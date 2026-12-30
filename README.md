@@ -95,12 +95,19 @@ python3 aelc.py main.py -o main.lua
 
 ## Структура пакета
 aelc    
+
     pyutil.py     Lua-ключевые слова + литералы (строки/числа)
+
     analysis.py   какие хелперы нужны
+    
     runtime.py    Lua-хелперы (print/input) + сборка вывода
+    
     generator.py  class LuaGenerator (обход AST)
+    
     pipeline.py   convert(): parse -> check -> generate -> assemble
+    
     cli.py        main(): аргументы и файловый ввод-вывод
+    
 aelc.py           (для удобства оставил хотя ии говорить что это не обязательно)
 
 
